@@ -1,38 +1,48 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Hospital Login</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityCare Hospital Booking System</title>
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: flex; height: 100vh; overflow: hidden; background: #2c3e50; }
+        .sidebar { width: 250px; background: #2c3e50; color: white; display: flex; flex-direction: column; overflow-y: auto; }
+        .sidebar-header { padding: 20px; background: #1a252f; text-align: center; border-bottom: 2px solid #3498db; }
+        .sidebar-header h2 { margin: 0; font-size: 20px; color: #3498db; }
+        .nav-group { margin: 15px 0 5px 0; padding: 0 20px; font-size: 12px; color: #7f8c8d; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; }
+        .sidebar a { color: #ecf0f1; text-decoration: none; padding: 12px 20px; display: block; border-left: 3px solid transparent; transition: all 0.3s; font-size: 14px; }
+        .sidebar a:hover { background: #34495e; border-left: 3px solid #3498db; }
+        .main-content { flex-grow: 1; background: #ecf0f1; position: relative; }
+        iframe { width: 100%; height: 100%; border: none; }
+    </style>
 </head>
+<body>
 
-<body class="loginPage">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2>CityCare Hub</h2>
+        </div>
+        
+        <div class="nav-group">Main Portal</div>
+        <a href="week1/program2_home.html" target="main-frame">🏠 Home Dashboard</a>
+        <a href="week1/program2_catalogue.html" target="main-frame">👨‍⚕️ Book Doctor</a>
+        <a href="week1/program2_registration.html" target="main-frame">📝 Registration</a>
+        <a href="week1/program2_login.html" target="main-frame">🔒 Patient Login</a>
+        
+        <div class="nav-group">Hospital Info (Week 1)</div>
+        <a href="week1/program1.html" target="main-frame">🏥 Services & Schedule</a>
+        <a href="week1/program3.html" target="main-frame">ℹ️ Info Viewer Tool</a>
+        <a href="week1/program4.html" target="main-frame">📋 Full Enrollment</a>
+        <a href="week1/program5.html" target="main-frame">🗺️ Floor Plan Map</a>
 
-<h1>City Hospital Appointment Booking System</h1>
+        <div class="nav-group">Dashboard (Week 2)</div>
+        <a href="week2/program1.html" target="main-frame">📢 Notices & About</a>
+        <a href="week2/program2.html" target="main-frame">👤 My Patient Record</a>
+    </div>
 
-<div class="loginBox">
-
-<h2>Patient Login</h2>
-
-<form action="home.html">
-
-<label>Username</label><br>
-<input type="text" required><br><br>
-
-<label>Password</label><br>
-<input type="password" required><br><br>
-
-<input type="submit" value="Login">
-
-</form>
-
-</div>
+    <div class="main-content">
+        <iframe name="main-frame" src="week1/program2_home.html" title="Main Application View"></iframe>
+    </div>
 
 </body>
 </html>
-<body>
-    <h1>Hello world</h1>
-    <iframe src="image.html" frameborder="400"></iframe>
-    <img src="hospital_image.html" alt="image">
-    <h2>Hello world</h2>
-    
-</body>

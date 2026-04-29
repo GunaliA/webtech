@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Appointment System - Home</title>
+    <style>
+        body { margin: 0; padding: 0; display: flex; flex-direction: column; height: 100vh; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .frame-header { height: 15%; background: #2c3e50; color: white; display: flex; align-items: center; justify-content: center; font-size: 24px; text-align: center; }
+        .main-area { display: flex; height: 85%; }
+        .frame-sidebar { width: 20%; background: #34495e; padding-top: 20px; }
+        .frame-sidebar a { display: block; color: white; padding: 15px; text-decoration: none; border-bottom: 1px solid #2c3e50; text-align: center; transition: background 0.3s; }
+        .frame-sidebar a:hover { background: #3498db; }
+        .frame-content { width: 80%; background: #ecf0f1; padding: 40px; box-sizing: border-box; overflow-y: auto; }
+    </style>
+</head>
+<body>
+    <!-- Frame 1: Header (Top) -->
+    <div class="frame-header">
+        <h1>CityCare Hospital Appointment System</h1>
+    </div>
+    <div class="main-area">
+        <!-- Frame 2: Navigation / Sidebar (Left) -->
+        <div class="frame-sidebar">
+            <a href="program2_home.html">Home</a>
+            <a href="program2_catalogue.html">Doctor Catalogue</a>
+            <a href="program2_registration.html">Patient Registration</a>
+            <a href="program2_login.html">Patient Login</a>
+        </div>
+        <!-- Frame 3: Main Content (Right) -->
+        <div class="frame-content">
+            <h2 style="color: #2c3e50;">Welcome to CityCare!</h2>
+            <p>Your health is our ultimate priority. Book appointments with top doctors instantly and seamlessly through our digital portal.</p>
+            <p>Please use the navigation menu on the left to browse our comprehensive doctor catalogue across all departments, register a new patient account to get started, or securely login to your existing dashboard.</p>
+        </div>
+    </div>
+</body>
+</html>

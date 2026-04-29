@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Floor Plan Image Map</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #e0eaf5; padding: 30px; text-align: center; margin: 0; }
+        h1 { color: #2c3e50; margin-bottom: 5px; }
+        .subtitle { color: #7f8c8d; margin-bottom: 30px; font-size: 16px; }
+        .layout-container { display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; align-items: stretch; margin-top: 20px; }
+        .map-section { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); width: 100%; max-width: 550px; }
+        .frame-section { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); width: 100%; max-width: 550px; display: flex; flex-direction: column; }
+        h3 { margin-top: 0; color: #34495e; border-bottom: 2px solid #ecf0f1; padding-bottom: 15px; margin-bottom: 20px; }
+        iframe { width: 100%; flex-grow: 1; border: 2px dashed #bdc3c7; border-radius: 8px; min-height: 400px; background: #f9f9f9; }
+        .instructions { color: #e67e22; font-weight: bold; font-size: 15px; margin-bottom: 15px; }
+        .hotspot-img { border-radius: 8px; border: 1px solid #ddd; max-width: 100%; height: auto; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .hotspot-img:hover { transform: scale(1.02); }
+        .links-area { margin-top: 30px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); display: inline-block; }
+        .links-area h3 { margin-bottom: 15px; padding-bottom: 10px; }
+        .links-area a { display: inline-block; text-decoration: none; color: white; background: #3498db; padding: 10px 20px; border-radius: 6px; margin: 0 10px; font-weight: bold; transition: background 0.3s; }
+        .links-area a:hover { background: #2980b9; }
+    </style>
+</head>
+<body>
+
+    <h1>Interactive Hospital Floor Plan</h1>
+    <div class="subtitle">Program 5: Image Map with Hotspots, Frames, and Links</div>
+    
+    <div class="layout-container">
+        <!-- Section 1: Image Map with Hotspots -->
+        <div class="map-section">
+            <h3>Real-world Location</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15228.188382747185!2d78.43105051918342!3d17.409549303038692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9713b19b646b%3A0xe5452f14aa428d05!2sCARE%20Hospitals%20-%20Banjara%20Hills%2C%20Hyderabad!5e0!3m2!1sen!2sin!4v1689255018654!5m2!1sen!2sin" width="100%" height="200" style="border:0; border-radius: 8px; margin-bottom: 20px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <h3 style="border-top: 1px solid #eee; padding-top: 15px; margin-top: 5px;">Facility Floor Plan (Hotspots)</h3>
+            <p class="instructions">👉 Click on the Left (Cardiology) or Right (Neurology) wing.</p>
+            
+            <img class="hotspot-img" src="https://via.placeholder.com/500x150/2ecc71/ffffff?text=Hospital+Floor+Plan+Hotspots" alt="Hospital Floor Plan Map" usemap="#hospitalmap">
+            
+            <map name="hospitalmap">
+                <!-- Hotspot 1: Left side -->
+                <area shape="rect" coords="0,0,250,150" alt="Cardiology Wing" href="program1.html" target="info-frame" title="View Services & Schedule">
+                
+                <!-- Hotspot 2: Right side -->
+                <area shape="rect" coords="251,0,500,150" alt="Neurology Wing" href="program2_catalogue.html" target="info-frame" title="View Doctor Catalogue">
+            </map>
+        </div>
+
+        <!-- Section 2: Destination Frame -->
+        <div class="frame-section">
+            <h3>Department Viewer Server</h3>
+            <iframe name="info-frame" src="program1.html" title="Department Info Frame"></iframe>
+        </div>
+    </div>
+
+    <!-- Section 3: Standard Links -->
+    <div class="links-area">
+        <h3>Quick Navigation Links</h3>
+        <a href="program2_home.html">🏠 Back to Home</a>
+        <a href="program4.html">📝 Enrollment Form</a>
+        <a href="program3.html">ℹ️ Interactive Dashboard</a>
+    </div>
+
+</body>
+</html>

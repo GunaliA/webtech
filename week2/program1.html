@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styles Demonstration - Hospital System</title>
+    
+    <!-- 3. EXTERNAL STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- 2. INTERNAL STYLESHEET -->
+    <style>
+        .internal-style-box {
+            background-color: #ecf0f1;
+            border: 2px dashed #95a5a6;
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 8px;
+            color: #2c3e50;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+        .internal-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e67e22; /* Orange color */
+            text-transform: uppercase;
+            border-left: 5px solid #e67e22;
+            padding-left: 10px;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Styled by External CSS -->
+    <div class="external-style-box">
+        <h1 class="external-title">CityCare Hospital - About Us</h1>
+        <p>Welcome to CityCare Hospital. We provide world-class medical facilities and experienced doctors round the clock. Your health is our priority, and our dedicated team is here to ensure you get the best treatment using state-of-the-art technology.</p>
+    </div>
+
+    <!-- Styled by Internal CSS -->
+    <div class="internal-style-box">
+        <h2 class="internal-title">Department Notice Board</h2>
+        <p><strong>Visitor Hours Update:</strong> Please be informed that the visiting hours for the Intensive Care Unit (ICU) have been revised. Visitors are now allowed strictly from 4:00 PM to 6:00 PM everyday. A maximum of two attendants per patient is permitted to ensure optimal patient recovery.</p>
+    </div>
+
+    <!-- 1. INLINE STYLES -->
+    <div style="background-color: #ffe6e6; border: 2px solid #ff4d4d; padding: 30px; border-radius: 8px; margin: 25px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <h2 style="color: #cc0000; margin-top: 0; font-family: 'Arial', sans-serif;">Critical Emergency Contact Info</h2>
+        <p style="color: #333; font-size: 16px; font-weight: bold;">For Life-Threatening Medical Emergencies immediately call emergency services.</p>
+        <p style="color: #333; font-size: 16px; margin-bottom: 0;"><strong>City Ambulance Service:</strong> 1-800-CITY-AMB</p>
+        <p style="color: #333; font-size: 16px; margin-top: 5px;"><strong>National Emergency Line:</strong> 911</p>
+    </div>
+
+</body>
+</html>

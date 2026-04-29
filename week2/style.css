@@ -1,0 +1,28 @@
+/* EXTERNAL STYLESHEET for Hospital Appointment System (Week 2 Program 1) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdfdfd;
+    margin: 40px;
+}
+
+.external-style-box {
+    background-color: #34495e;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin: 20px 0;
+}
+
+.external-title {
+    color: #3498db;
+    margin-top: 0;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    font-size: 26px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 16px;
+}
